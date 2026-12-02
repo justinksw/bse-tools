@@ -15,7 +15,7 @@ Entrance hub for Justin’s HK BSE / MVAC teaching tools.
 ## Branches
 
 - `main` — live hub (GitHub Pages)
-- `preview` — tracks main after live ship
+- `preview` — legacy staging branch; not kept in sync with `main` (may lack tools on live)
 
 ## Design source
 
